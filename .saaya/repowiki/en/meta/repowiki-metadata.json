@@ -1,0 +1,230 @@
+{
+  "knowledge_relations": [],
+  "wiki_catalogs": [
+    {
+      "id": "a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n8",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "name": "Getting Started",
+      "description": "Introduction to Sayaclaw AI Orchestrator, installation, and basic usage.",
+      "prompt": "Write a comprehensive getting started guide for the Sayaclaw AI Orchestrator. Include: 1) Prerequisites (Node.js, npm/yarn versions), 2) Installation steps (clone repo, install dependencies), 3) Basic configuration (key files: package.json, tsconfig.json), 4) Running the project (dev/prod modes), 5) Verifying the setup, 6) Next steps. Reference the README.md for initial setup instructions. Target audience: new developers.",
+      "progress_status": "completed",
+      "dependent_files": "README.md,package.json,tsconfig.json",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "id": "b2c3d4e5-f6g7-8901-h2i3-j4k5l6m7n8o9",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "name": "Architecture Overview",
+      "description": "High-level architecture of the Sayaclaw AI Orchestrator system.",
+      "prompt": "Create an architecture overview document that explains: 1) System components and their interactions, 2) Data flow diagrams, 3) Key modules and their responsibilities, 4) High-level workflow of the orchestrator (e.g., request handling, AI model coordination), 5) Scalability and extensibility considerations. Use Mermaid.js diagrams where applicable. Assume the reader is familiar with AI orchestration concepts but not the specific implementation.",
+      "progress_status": "completed",
+      "dependent_files": "README.md",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "id": "c3d4e5f6-g7h8-9012-i3j4-k5l6m7n8o9p0",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "name": "Technology Stack",
+      "description": "Detailed breakdown of the technologies used in the project.",
+      "prompt": "Document the technology stack with the following sections: 1) Core languages (TypeScript), 2) Frameworks/libraries (list from package.json), 3) Build tools (tsconfig.json, bundlers if any), 4) AI/ML dependencies (e.g., TensorFlow, PyTorch via APIs), 5) Infrastructure (if applicable, e.g., Docker, Kubernetes), 6) Development tools (testing, linting). Justify the choice of each major technology. Include version numbers where relevant.",
+      "progress_status": "completed",
+      "dependent_files": "package.json,tsconfig.json",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "id": "d4e5f6g7-h8i9-0123-j4k5-l6m7n8o9p0q1",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "name": "AI Orchestrator Core",
+      "description": "Deep dive into the root module: Sayaclaw AI Orchestrator.",
+      "prompt": "Write a detailed article about the Sayaclaw AI Orchestrator module covering: 1) Purpose and scope, 2) Key features (e.g., model routing, load balancing, prompt engineering), 3) Internal architecture (sub-components), 4) Configuration options (environment variables, config files), 5) Example use cases, 6) Performance considerations. Include code snippets for critical paths. Assume the reader has read the Architecture Overview.",
+      "progress_status": "completed",
+      "dependent_files": "package.json,tsconfig.json",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "id": "e5f6g7h8-i9j0-1234-k5l6-m7n8o9p0q1r2",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "name": "Configuration Guide",
+      "description": "How to configure the Sayaclaw AI Orchestrator for different environments.",
+      "prompt": "Create a configuration guide that explains: 1) Environment-specific configurations (dev, staging, prod), 2) Customizing package.json scripts, 3) TypeScript compiler options (tsconfig.json) and their impact, 4) Managing secrets and sensitive data, 5) Extending configurations for new AI models or providers. Include a troubleshooting section for common config errors.",
+      "progress_status": "completed",
+      "dependent_files": "package.json,tsconfig.json,README.md",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "id": "f6g7h8i9-j0k1-2345-l6m7-n8o9p0q1r2s3",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "name": "Deployment",
+      "description": "Deploying the Sayaclaw AI Orchestrator in production.",
+      "prompt": "Write a deployment guide covering: 1) Prerequisites (server requirements, dependencies), 2) Build process (compiling TypeScript, optimizing assets), 3) Deployment options (Docker, cloud providers, bare metal), 4) Scaling strategies (horizontal/vertical), 5) Monitoring and logging setup, 6) CI/CD pipeline integration. Include example deployment scripts or Dockerfiles if applicable.",
+      "progress_status": "completed",
+      "dependent_files": "package.json",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "id": "g7h8i9j0-k1l2-3456-m7n8-o9p0q1r2s3t4",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "name": "API Reference",
+      "description": "Comprehensive API documentation for the orchestrator.",
+      "prompt": "Generate an API reference document that includes: 1) REST/GraphQL/WebSocket endpoints (if any), 2) Request/response schemas, 3) Authentication/authorization mechanisms, 4) Error codes and handling, 5) Rate limiting and quotas, 6) Example API calls in multiple languages (cURL, Python, JavaScript). Organize by functionality (e.g., model inference, health checks).",
+      "progress_status": "completed",
+      "dependent_files": "package.json",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "id": "h8i9j0k1-l2m3-4567-n8o9-p0q1r2s3t4u5",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "name": "Extending the Orchestrator",
+      "description": "How to add new AI models or custom logic.",
+      "prompt": "Write a guide for extending the Sayaclaw AI Orchestrator with: 1) Adding new AI model providers (step-by-step), 2) Custom routing logic, 3) Plugin/extension architecture (if applicable), 4) Modifying core orchestration algorithms, 5) Testing new integrations, 6) Contribution guidelines. Include a simple example (e.g., adding a new LLM provider).",
+      "progress_status": "completed",
+      "dependent_files": "package.json,tsconfig.json",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "id": "i9j0k1l2-m3n4-5678-o9p0-q1r2s3t4u5v6",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "name": "Troubleshooting",
+      "description": "Common issues and their solutions.",
+      "prompt": "Compile a troubleshooting guide with: 1) Installation errors (dependency conflicts, Node.js version issues), 2) Runtime errors (type errors, module not found), 3) Performance bottlenecks, 4) AI model-specific issues (timeouts, rate limits), 5) Logging and debugging tips, 6) FAQ section. Organize by error category and include stack traces or logs where helpful.",
+      "progress_status": "completed",
+      "dependent_files": "README.md,package.json",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    }
+  ],
+  "wiki_items": [
+    {
+      "catalog_id": "a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n8",
+      "title": "Getting Started",
+      "description": "",
+      "extend": "{}",
+      "progress_status": "completed",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "reference_count": 0,
+      "id": "44704676-f8b2-4b48-b46e-e06aa0ed8bd5",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "catalog_id": "b2c3d4e5-f6g7-8901-h2i3-j4k5l6m7n8o9",
+      "title": "Architecture Overview",
+      "description": "",
+      "extend": "{}",
+      "progress_status": "completed",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "reference_count": 0,
+      "id": "dc98a289-a385-4c23-9e2a-b462e6bf1ea7",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "catalog_id": "c3d4e5f6-g7h8-9012-i3j4-k5l6m7n8o9p0",
+      "title": "Technology Stack",
+      "description": "",
+      "extend": "{}",
+      "progress_status": "completed",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "reference_count": 0,
+      "id": "247ce32f-cd2b-4f77-956e-d00a701ca8c8",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "catalog_id": "d4e5f6g7-h8i9-0123-j4k5-l6m7n8o9p0q1",
+      "title": "AI Orchestrator Core",
+      "description": "",
+      "extend": "{}",
+      "progress_status": "completed",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "reference_count": 0,
+      "id": "919994a3-b655-4a94-8eab-dcf9b9759fd5",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "catalog_id": "e5f6g7h8-i9j0-1234-k5l6-m7n8o9p0q1r2",
+      "title": "Configuration Guide",
+      "description": "",
+      "extend": "{}",
+      "progress_status": "completed",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "reference_count": 0,
+      "id": "6f7ff488-6672-4cda-ad14-5720f96450c7",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "catalog_id": "f6g7h8i9-j0k1-2345-l6m7-n8o9p0q1r2s3",
+      "title": "Deployment",
+      "description": "",
+      "extend": "{}",
+      "progress_status": "completed",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "reference_count": 0,
+      "id": "66c55f48-d1b8-4335-ace8-0c18133dc5aa",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "catalog_id": "g7h8i9j0-k1l2-3456-m7n8-o9p0q1r2s3t4",
+      "title": "API Reference",
+      "description": "",
+      "extend": "{}",
+      "progress_status": "completed",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "reference_count": 0,
+      "id": "e3a019da-5ded-432d-a46e-4e10bd7e345a",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "catalog_id": "h8i9j0k1-l2m3-4567-n8o9-p0q1r2s3t4u5",
+      "title": "Extending the Orchestrator",
+      "description": "",
+      "extend": "{}",
+      "progress_status": "completed",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "reference_count": 0,
+      "id": "bb5bf36f-d6ab-4c40-88ec-db114ddd8d02",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    },
+    {
+      "catalog_id": "i9j0k1l2-m3n4-5678-o9p0-q1r2s3t4u5v6",
+      "title": "Troubleshooting",
+      "description": "",
+      "extend": "{}",
+      "progress_status": "completed",
+      "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+      "reference_count": 0,
+      "id": "aca6cbda-a9a4-4add-b7c9-19707e40b79f",
+      "gmt_create": "2026-07-26T19:40:54.910Z",
+      "gmt_modified": "2026-07-26T19:40:54.910Z"
+    }
+  ],
+  "wiki_overview": {
+    "content": "# sayaclaw\nAuto-generated knowledge base.",
+    "id": "df44d48b-df19-43c9-b24c-81025f4dd815",
+    "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e"
+  },
+  "wiki_readme": {
+    "content": "# Sayaclaw AI Orchestrator\n\nSayaclaw is a powerful AI-driven orchestrator designed to streamline various tasks through an intelligent agent. It supports multiple operational modes, including a command-line interface, a Telegram bot, and an autonomous agent for planning and execution.\n\n## Features\n\n*   **Multi-mode Operation:** Seamlessly switch between Agent, Ask, Plan, and Telegram modes to suit your needs.\n*   **AI-Powered Agent:** Utilizes advanced AI models for intelligent task planning, execution, and decision-making.\n*   **Task Planning & Execution:** Generate and follow detailed plans to accomplish complex objectives, leveraging integrated tools.\n*   **Question Answering:** Quickly get answers to your queries in \"Ask\" mode.\n*   **Telegram Bot Integration:** Interact with the AI orchestrator through a user-friendly Telegram bot for on-the-go access.\n*   **Command-Line Interface (CLI):** Full control and interaction via the terminal for developers and power users.\n*   **Web Interaction:** Capability to interact with web content, enabling the agent to gather information and perform actions online using tools like Firecrawl.\n\n## Installation\n\nTo set up Sayaclaw, you will need [Bun](https://bun.sh/) installed on your system.\n\n1.  **Clone the repository:**\n    ```bash\n    git clone https://github.com/your-repo/sayaclaw.git # Replace with actual repo URL\n    cd sayaclaw\n    ```\n2.  **Install dependencies:**\n    ```bash\n    bun install\n    ```\n\n## Usage\n\nSayaclaw can be run in various modes depending on the task you want to perform.\n\n### General Usage\n\n```bash\nbun run index.ts [mode] [arguments]\n```\n\n### Modes\n\n*   **Agent Mode:** For autonomous task execution.\n    ```bash\n    bun run index.ts agent\n    ```\n*   **Ask Mode:** To ask a question and get a direct answer.\n    ```bash\n    bun run index.ts ask \"What is the capital of France?\"\n    ```\n*   **Plan Mode:** To define a task and have the AI generate a plan.\n    ```bash\n    bun run index.ts plan \"Research the best AI models for code generation.\"\n    ```\n*   **Telegram Mode:** To start the Telegram bot.\n    ```bash\n    bun run index.ts telegram\n    ```\n    *(Note: Telegram mode requires proper configuration of bot tokens and other settings, likely in environment variables or `ai/ai.config.ts`.)*\n\n## Configuration\n\nAI model settings and other configurations may be managed within `ai/ai.config.ts` and through environment variables. Refer to the specific mode documentation or source code for detailed configuration options.\n",
+    "id": "0b8adcda-4270-499a-9300-e9d140717d23",
+    "repo_id": "d18cc05d-1fca-47ff-82d8-243162c6647e"
+  },
+  "wiki_repo": {
+    "id": "d18cc05d-1fca-47ff-82d8-243162c6647e",
+    "name": "sayaclaw",
+    "progress_status": "completed",
+    "wiki_present_status": "COMPLETED"
+  }
+}
